@@ -1,0 +1,62 @@
+{
+ "total": 11,
+ "passed": 11,
+ "failed": 0,
+ "results": [
+  {
+   "test": "A1 Dry run: weekly report is logged, not sent",
+   "pass": true,
+   "detail": "result=logged, sent=0, logRows=1"
+  },
+  {
+   "test": "A2 Report goes to the Delivery Head email from Settings",
+   "pass": true,
+   "detail": "delivery.head@example.com"
+  },
+  {
+   "test": "A3 Subject shows RAG status, program week and as-of date",
+   "pass": true,
+   "detail": "[Red] Weekly delivery report: PG Certificate in Product Management (Online), week 11 (as of 18-Oct-2026)"
+  },
+  {
+   "test": "A4 Report KPIs match the dashboard exactly",
+   "pass": true,
+   "detail": "8 values matched"
+  },
+  {
+   "test": "A5 HTML version is produced and escapes text",
+   "pass": true,
+   "detail": "3172 chars"
+  },
+  {
+   "test": "A6 One reminder per At-Risk learner",
+   "pass": true,
+   "detail": "reminders=10, at-risk=10"
+  },
+  {
+   "test": "A7 Dry run: reminders logged, none sent",
+   "pass": true,
+   "detail": "sent=0"
+  },
+  {
+   "test": "A8 Reminder is personalised (name, attendance, missed, threshold)",
+   "pass": true,
+   "detail": "learner003@example.com"
+  },
+  {
+   "test": "A9 Live mode sends via MailApp (1 report + reminders)",
+   "pass": true,
+   "detail": "sent=11"
+  },
+  {
+   "test": "A10 Weekly trigger installs once even if run twice",
+   "pass": true,
+   "detail": "triggers=1"
+  },
+  {
+   "test": "A11 onOpen() builds the Delivery Tools menu",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

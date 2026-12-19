@@ -1,0 +1,1116 @@
+{
+ "summary": {
+  "total_checks": 155,
+  "passed": 155,
+  "failed": 0,
+  "formulas_in_workbook": 982,
+  "base_kpis": {
+   "Total enrolled learners": 60,
+   "Onboarding completion": 0.95,
+   "Active (on track)": 44,
+   "At-Risk learners": 10,
+   "Not onboarded": 3,
+   "Dropped": 3,
+   "Certified": 0,
+   "Avg attendance (onboarded, not dropped)": 0.846560846560847,
+   "Assignment submission rate": 0.888888888888889,
+   "Sessions conducted (all event types)": 26,
+   "Calendar adherence (on time)": 0.851851851851852,
+   "Slipped sessions": 3,
+   "Overdue sessions": 1,
+   "Faculty unconfirmed (lead window)": 1,
+   "Open issues (Risk Log)": 4,
+   "Open issues escalated to Delivery Head": 2,
+   "Program week (as of)": 11,
+   "Overall delivery status (RAG)": "Red"
+  }
+ },
+ "results": [
+  {
+   "id": "T1",
+   "test": "Base workbook recalculates with 0 formula errors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true,
+   "detail": "982 formulas evaluated"
+  },
+  {
+   "id": "T2-L",
+   "test": "Learner metrics, risk flag and stage match independent model (learners)",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "T2-C",
+   "test": "Calendar status and risk flag match independent model (events)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Total enrolled learners",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Onboarding completion",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Active (on track)",
+   "expected": 44,
+   "actual": 44,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: At-Risk learners",
+   "expected": 10,
+   "actual": 10,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Not onboarded",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Dropped",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Certified",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Avg attendance (onboarded, not dropped)",
+   "expected": 0.8465608465608466,
+   "actual": 0.846560846560847,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Assignment submission rate",
+   "expected": 0.8888888888888888,
+   "actual": 0.888888888888889,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Sessions conducted (all event types)",
+   "expected": 26,
+   "actual": 26,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Calendar adherence (on time)",
+   "expected": 0.8518518518518519,
+   "actual": 0.851851851851852,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Slipped sessions",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Overdue sessions",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Faculty unconfirmed (lead window)",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Open issues (Risk Log)",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Open issues escalated to Delivery Head",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Program week (as of)",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "id": "T2-K",
+   "test": "KPI: Overall delivery status (RAG)",
+   "expected": "Red",
+   "actual": "Red",
+   "pass": true
+  },
+  {
+   "id": "T5",
+   "test": "Risk reason filled for every At-Risk learner and only for them",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "id": "S1",
+   "test": "Learner LRN001 stops attending from week 5: recalculates with 0 formula errors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S1",
+   "test": "LRN001 moves Active -> At-Risk",
+   "expected": "At-Risk",
+   "actual": "At-Risk",
+   "pass": true
+  },
+  {
+   "id": "S1-L",
+   "test": "Learner metrics, risk flag and stage match independent model (learners)",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S1-C",
+   "test": "Calendar status and risk flag match independent model (events)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Total enrolled learners",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Onboarding completion",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Active (on track)",
+   "expected": 43,
+   "actual": 43,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: At-Risk learners",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Not onboarded",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Dropped",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Certified",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Avg attendance (onboarded, not dropped)",
+   "expected": 0.8350970017636684,
+   "actual": 0.835097001763668,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Assignment submission rate",
+   "expected": 0.8888888888888888,
+   "actual": 0.888888888888889,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Sessions conducted (all event types)",
+   "expected": 26,
+   "actual": 26,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Calendar adherence (on time)",
+   "expected": 0.8518518518518519,
+   "actual": 0.851851851851852,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Slipped sessions",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Overdue sessions",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Faculty unconfirmed (lead window)",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Open issues (Risk Log)",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Open issues escalated to Delivery Head",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Program week (as of)",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "id": "S1-K",
+   "test": "KPI: Overall delivery status (RAG)",
+   "expected": "Red",
+   "actual": "Red",
+   "pass": true
+  },
+  {
+   "id": "S2",
+   "test": "Overdue session L22 is conducted: recalculates with 0 formula errors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S2",
+   "test": "Overdue sessions drop to 0",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S2",
+   "test": "Calendar adherence improves vs base",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "id": "S2-L",
+   "test": "Learner metrics, risk flag and stage match independent model (learners)",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S2-C",
+   "test": "Calendar status and risk flag match independent model (events)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Total enrolled learners",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Onboarding completion",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Active (on track)",
+   "expected": 44,
+   "actual": 44,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: At-Risk learners",
+   "expected": 10,
+   "actual": 10,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Not onboarded",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Dropped",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Certified",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Avg attendance (onboarded, not dropped)",
+   "expected": 0.8465608465608466,
+   "actual": 0.846560846560847,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Assignment submission rate",
+   "expected": 0.8888888888888888,
+   "actual": 0.888888888888889,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Sessions conducted (all event types)",
+   "expected": 27,
+   "actual": 27,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Calendar adherence (on time)",
+   "expected": 0.8888888888888888,
+   "actual": 0.888888888888889,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Slipped sessions",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Overdue sessions",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Faculty unconfirmed (lead window)",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Open issues (Risk Log)",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Open issues escalated to Delivery Head",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Program week (as of)",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "id": "S2-K",
+   "test": "KPI: Overall delivery status (RAG)",
+   "expected": "Red",
+   "actual": "Red",
+   "pass": true
+  },
+  {
+   "id": "S3",
+   "test": "Attendance threshold raised to 85%: recalculates with 0 formula errors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S3",
+   "test": "At-Risk count increases vs base",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "id": "S3-L",
+   "test": "Learner metrics, risk flag and stage match independent model (learners)",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S3-C",
+   "test": "Calendar status and risk flag match independent model (events)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Total enrolled learners",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Onboarding completion",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Active (on track)",
+   "expected": 40,
+   "actual": 40,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: At-Risk learners",
+   "expected": 14,
+   "actual": 14,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Not onboarded",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Dropped",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Certified",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Avg attendance (onboarded, not dropped)",
+   "expected": 0.8465608465608466,
+   "actual": 0.846560846560847,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Assignment submission rate",
+   "expected": 0.8888888888888888,
+   "actual": 0.888888888888889,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Sessions conducted (all event types)",
+   "expected": 26,
+   "actual": 26,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Calendar adherence (on time)",
+   "expected": 0.8518518518518519,
+   "actual": 0.851851851851852,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Slipped sessions",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Overdue sessions",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Faculty unconfirmed (lead window)",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Open issues (Risk Log)",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Open issues escalated to Delivery Head",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Program week (as of)",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "id": "S3-K",
+   "test": "KPI: Overall delivery status (RAG)",
+   "expected": "Red",
+   "actual": "Red",
+   "pass": true
+  },
+  {
+   "id": "S4",
+   "test": "Faculty confirms L24: recalculates with 0 formula errors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S4",
+   "test": "Faculty unconfirmed count drops to 0",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S4-L",
+   "test": "Learner metrics, risk flag and stage match independent model (learners)",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S4-C",
+   "test": "Calendar status and risk flag match independent model (events)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Total enrolled learners",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Onboarding completion",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Active (on track)",
+   "expected": 44,
+   "actual": 44,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: At-Risk learners",
+   "expected": 10,
+   "actual": 10,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Not onboarded",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Dropped",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Certified",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Avg attendance (onboarded, not dropped)",
+   "expected": 0.8465608465608466,
+   "actual": 0.846560846560847,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Assignment submission rate",
+   "expected": 0.8888888888888888,
+   "actual": 0.888888888888889,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Sessions conducted (all event types)",
+   "expected": 26,
+   "actual": 26,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Calendar adherence (on time)",
+   "expected": 0.8518518518518519,
+   "actual": 0.851851851851852,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Slipped sessions",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Overdue sessions",
+   "expected": 1,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Faculty unconfirmed (lead window)",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Open issues (Risk Log)",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Open issues escalated to Delivery Head",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Program week (as of)",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "id": "S4-K",
+   "test": "KPI: Overall delivery status (RAG)",
+   "expected": "Red",
+   "actual": "Red",
+   "pass": true
+  },
+  {
+   "id": "S5",
+   "test": "Program completed (as-of after end date): recalculates with 0 formula errors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S5",
+   "test": "Certified learners > 0 after program end",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "id": "S5-L",
+   "test": "Learner metrics, risk flag and stage match independent model (learners)",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S5-C",
+   "test": "Calendar status and risk flag match independent model (events)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Total enrolled learners",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Onboarding completion",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Active (on track)",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: At-Risk learners",
+   "expected": 7,
+   "actual": 7,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Not onboarded",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Dropped",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Certified",
+   "expected": 47,
+   "actual": 47,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Avg attendance (onboarded, not dropped)",
+   "expected": 0.9328703703703703,
+   "actual": 0.93287037037037,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Assignment submission rate",
+   "expected": 0.9537037037037037,
+   "actual": 0.953703703703704,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Sessions conducted (all event types)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Calendar adherence (on time)",
+   "expected": 0.9516129032258065,
+   "actual": 0.951612903225807,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Slipped sessions",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Overdue sessions",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Faculty unconfirmed (lead window)",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Open issues (Risk Log)",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Open issues escalated to Delivery Head",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Program week (as of)",
+   "expected": 24,
+   "actual": 24,
+   "pass": true
+  },
+  {
+   "id": "S5-K",
+   "test": "KPI: Overall delivery status (RAG)",
+   "expected": "Amber",
+   "actual": "Amber",
+   "pass": true
+  },
+  {
+   "id": "S6",
+   "test": "Clean week: everything on track: recalculates with 0 formula errors",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S6",
+   "test": "Overall RAG status = Green",
+   "expected": "Green",
+   "actual": "Green",
+   "pass": true
+  },
+  {
+   "id": "S6-L",
+   "test": "Learner metrics, risk flag and stage match independent model (learners)",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S6-C",
+   "test": "Calendar status and risk flag match independent model (events)",
+   "expected": 62,
+   "actual": 62,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Total enrolled learners",
+   "expected": 60,
+   "actual": 60,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Onboarding completion",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Active (on track)",
+   "expected": 54,
+   "actual": 54,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: At-Risk learners",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Not onboarded",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Dropped",
+   "expected": 3,
+   "actual": 3,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Certified",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Avg attendance (onboarded, not dropped)",
+   "expected": 1.0,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Assignment submission rate",
+   "expected": 1.0,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Sessions conducted (all event types)",
+   "expected": 27,
+   "actual": 27,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Calendar adherence (on time)",
+   "expected": 1.0,
+   "actual": 1,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Slipped sessions",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Overdue sessions",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Faculty unconfirmed (lead window)",
+   "expected": 0,
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Open issues (Risk Log)",
+   "expected": 4,
+   "actual": 4,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Open issues escalated to Delivery Head",
+   "expected": 2,
+   "actual": 2,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Program week (as of)",
+   "expected": 11,
+   "actual": 11,
+   "pass": true
+  },
+  {
+   "id": "S6-K",
+   "test": "KPI: Overall delivery status (RAG)",
+   "expected": "Green",
+   "actual": "Green",
+   "pass": true
+  }
+ ]
+}

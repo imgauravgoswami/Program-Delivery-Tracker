@@ -1,0 +1,46 @@
+To: delivery.head@example.com
+Subject: [Red] Weekly delivery report: PG Certificate in Product Management (Online), week 11 (as of 18-Oct-2026)
+
+Hi,
+
+Weekly delivery status for PG Certificate in Product Management (Online) (Partner University (simulated), Cohort 1). Overall status: Red.
+
+KEY METRICS
+- Enrolled: 60
+- Onboarding completion: 95.0%
+- Active (on track): 44
+- At-Risk: 10
+- Not onboarded: 3
+- Dropped: 3
+- Avg attendance: 84.7%
+- Assignment submission rate: 88.9%
+- Calendar adherence (on time): 85.2%
+- Slipped / overdue sessions: 3 / 1
+- Faculty unconfirmed: 1
+- Open issues (escalated): 4 (2)
+
+CALENDAR: NEEDS ACTION (2)
+- L22 (Metrics & Analytics, planned 17-Oct-2026): Reschedule needed
+- L24 (Metrics & Analytics, planned 24-Oct-2026): Faculty unconfirmed
+
+AT-RISK LEARNERS (10)
+- LRN003 Kavya Iyer: Attendance 38%
+- LRN008 Priya Patel: Attendance 48%
+- LRN010 Meera Verma: Attendance 48%
+- LRN014 Meera Mehta: Attendance 38%; 2 assignments missed
+- LRN027 Pooja Joshi: Attendance 33%; 2 assignments missed
+- LRN041 Vivaan Mehta: 2 assignments missed
+- LRN046 Tanvi Rao: Attendance 67%
+- LRN049 Meera Iyer: Attendance 52%; 3 assignments missed
+- LRN050 Rohan Das: Attendance 38%; 4 assignments missed
+- LRN054 Arjun Sharma: 2 assignments missed
+
+OPEN ISSUES (4)
+- R02 [Medium] 3 learners have not completed LMS onboarding (owner: Gaurav)
+- R03 [High, ESCALATED] Partner university yet to share mid-term question paper format (owner: Gaurav)
+- R05 [High, ESCALATED] L22 not conducted: faculty unavailable, new date pending (owner: Gaurav)
+- R06 [Medium] Faculty not yet confirmed for L24 (next week) (owner: Aditya)
+
+Reminder emails to At-Risk learners: 10 queued.
+
+Gaurav Goswami, Program Manager
